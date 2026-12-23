@@ -1,0 +1,16 @@
+Hostname,True_Compliance_Status,Compliance_Reason,OS_Category,Location,Allocation_Status,Account_Name,Allocated_User,Allocated_Email
+LPBL7ND9RG3,Partially Compliant,"Fully Deployed, Offline >7d in Desktop Central, Forcepoint, ZTIA",WINDOWS,Bangalore,Allocated,Sabre GLBL Inc.,Basavaraj Sonnad [121574],basavaraj.sonnad@tenarai.com
+LPBL5CD4470Y30,Partially Compliant,"Fully Deployed, Offline >7d in Desktop Central, Forcepoint",WINDOWS,Bangalore,Allocated,Sabre GLBL Inc.,Chilukala Reddy [114096],yaswanth.reddy@tenarai.com
+LPBL8BQMLG3,Partially Compliant,"Fully Deployed, Offline >7d in Desktop Central, Forcepoint, ZTIA",WINDOWS,Bangalore,Allocated,Sabre GLBL Inc.,Chandan Kumar [123964],chandan.kumar@tenarai.com
+LPBL5LNVPG3,Partially Compliant,"Fully Deployed, Offline >7d in Desktop Central, Forcepoint, ZTIA",WINDOWS,Bangalore,Allocated,Sabre GLBL Inc.,Harish K [124009],harish.gk@tenarai.com
+LPBL5CD5324GQV,Partially Compliant,"Fully Deployed, Offline >7d in Desktop Central, Forcepoint, ZTIA",WINDOWS,Bangalore,Allocated,Sabre GLBL Inc.,Ayush Kumar [123393],ayush2.kumar@tenarai.com
+LPBLHP99RG3,Partially Compliant,"Fully Deployed, Offline >7d in Desktop Central, Forcepoint, ZTIA",WINDOWS,Bangalore,Allocated,Sabre GLBL Inc.,Shanmugapriya Srinivasan  [123998],shanmugapriya.s@tenarai.com
+LPBL5CD2098FNX,Partially Compliant,"Fully Deployed, Offline >7d in Desktop Central, Forcepoint, ZTIA",WINDOWS,Bangalore,Allocated,Sabre GLBL Inc.,Ajay Kumar Nayak  [124140],ajay.nayak@tenarai.com
+LPBL5LTBRG3,Partially Compliant,"Fully Deployed, Offline >7d in Desktop Central, Forcepoint, ZTIA",WINDOWS,Bangalore,Allocated,Sabre GLBL Inc.,Padmini S [116395],padmini.s@tenarai.com
+LPBLHNNVPG3,Non-Compliant,"Fully Deployed, All Applicable Tools Offline >7d",WINDOWS,Bangalore,Allocated,Sabre GLBL Inc.,Sidharth Chandra Mishra [124715],sidharth.mishra@tenarai.com
+LPBL91KLR93,Non-Compliant,"Fully Deployed, All Applicable Tools Offline >7d",WINDOWS,Bangalore,Allocated,Sabre GLBL Inc.,Satyajit patra  [122712],satyajit.patra@tenarai.com
+LPBL5CD202JNMM,Partially Compliant,"Fully Deployed, Offline >7d in Desktop Central",WINDOWS,Bangalore,Allocated,Sabre GLBL Inc.,Kumar Mahadik [123032],kumar.mahadik@tenarai.com
+LPPU5CD1207KTD,Partially Compliant,"Fully Deployed, Offline >7d in Forcepoint",WINDOWS,Pune,Allocated,Sabre GLBL Inc.,Arnab Saha [115988],arnab.saha@tenarai.com
+LPBL5CD2098FTH,Partially Compliant,"Fully Deployed, Offline >7d in ZTIA",WINDOWS,Bangalore,Allocated,Sabre GLBL Inc.,Anika Suna [124752],anika.suna@tenarai.com
+LPBL8P99RG3,Non-Compliant,"Fully Deployed, All Applicable Tools Offline >7d",WINDOWS,Bangalore,Allocated,Corporate Pool,Chandana G N [122217],chandana.gn@tenarai.com
+LPBLD8MVPG3,Partially Compliant,"Fully Deployed, Offline >7d in Desktop Central, Forcepoint, ZTIA",WINDOWS,Bangalore,Allocated,Sabre GLBL Inc.,Meruga Pavan Kumar [116141],pavankumar.m@tenarai.com
